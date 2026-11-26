@@ -3,7 +3,7 @@
 <h3>تولید کد فعال‌سازی CostIQ</h3><p>شناسه مشتری را از تنظیمات برنامه بگیرید. این فایل را فقط برای خودتان نگه دارید.</p>
 <input id="c" dir="ltr" placeholder="شناسه مشتری (مثلاً K7M2QX)"><button onclick="g()">تولید کد</button><div id="o" dir="ltr"></div>
 <script>
-const SALT='costiq-change-me';
+const SALT='123456780';
 function keyOf(c){let h=2166136261;const s=SALT+c;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}let g=h;for(let i=0;i<s.length;i++){g=Math.imul(g^s.charCodeAt(i),2246822519)>>>0;g^=g>>>13}const t=(h.toString(36)+g.toString(36)).toUpperCase().replace(/[^A-Z0-9]/g,'').padEnd(8,'0').slice(0,8);return t.slice(0,4)+'-'+t.slice(4)}
 function g(){const c=document.getElementById('c').value.trim().toUpperCase();document.getElementById('o').textContent=c?keyOf(c):''}
 </script></body></html>
