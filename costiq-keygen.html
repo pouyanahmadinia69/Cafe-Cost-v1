@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CostIQ Keygen</title>
+<style>body{font-family:Tahoma,sans-serif;background:#F3E8CF;color:#3B2A1C;padding:20px;max-width:420px;margin:auto}input,button{width:100%;padding:12px;font-size:16px;margin:6px 0;border-radius:10px;border:1px solid #E3D3B1}button{background:#6B4226;color:#fff;border:0}#o{font-size:26px;text-align:center;font-weight:bold;letter-spacing:2px;margin-top:14px}</style></head><body>
+<h3>تولید کد فعال‌سازی CostIQ</h3><p>شناسه مشتری را از تنظیمات برنامه بگیرید. این فایل را فقط برای خودتان نگه دارید.</p>
+<input id="c" dir="ltr" placeholder="شناسه مشتری (مثلاً K7M2QX)"><button onclick="g()">تولید کد</button><div id="o" dir="ltr"></div>
+<script>
+const SALT='costiq-change-me';
+function keyOf(c){let h=2166136261;const s=SALT+c;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}let g=h;for(let i=0;i<s.length;i++){g=Math.imul(g^s.charCodeAt(i),2246822519)>>>0;g^=g>>>13}const t=(h.toString(36)+g.toString(36)).toUpperCase().replace(/[^A-Z0-9]/g,'').padEnd(8,'0').slice(0,8);return t.slice(0,4)+'-'+t.slice(4)}
+function g(){const c=document.getElementById('c').value.trim().toUpperCase();document.getElementById('o').textContent=c?keyOf(c):''}
+</script></body></html>
