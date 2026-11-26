@@ -97,7 +97,7 @@ const KEY='sandwich_db_v2';
 let db={shop:'ساندویچی من',mats:[],foods:[],buys:[],sales:[],exps:[]};
 try{const s=localStorage.getItem(KEY);if(s)db=Object.assign(db,JSON.parse(s))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){}};
-const SUPPORT='شماره پشتیبانی را اینجا بنویسید';const SALT='costiq-change-me';const LIM={foods:10,mats:20,days:30};
+const SUPPORT='09352000842';const SALT='123456780';const LIM={foods:10,mats:20,days:30};
 function keyOf(c){let h=2166136261;const s=SALT+c;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}let g=h;for(let i=0;i<s.length;i++){g=Math.imul(g^s.charCodeAt(i),2246822519)>>>0;g^=g>>>13}const t=(h.toString(36)+g.toString(36)).toUpperCase().replace(/[^A-Z0-9]/g,'').padEnd(8,'0').slice(0,8);return t.slice(0,4)+'-'+t.slice(4)}
 if(!db.cid){db.cid=Array.from({length:6},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)]).join('');save()}
 const isPro=()=>!!db.code&&String(db.code).toUpperCase()===keyOf(db.cid);
